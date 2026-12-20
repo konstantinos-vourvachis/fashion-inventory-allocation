@@ -1,0 +1,8 @@
+# Small deterministic configuration used by CI and the integration test.
+sim:
+  dev_seeds: [1000, 1001]
+  eval_seeds: [5000, 5001, 5002]
+  sens_seeds: [7000, 7001]
+  demo_seed: 42
+  n_workers: 1
+opt: {milp_time_limit_s: 30}

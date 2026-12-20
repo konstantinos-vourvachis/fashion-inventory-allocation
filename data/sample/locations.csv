@@ -1,0 +1,7 @@
+loc_id,name,channel,capacity_units,ship_lead_weeks,data_origin
+S01,Milan flagship,store,1100,2,SIMULATED
+S02,Paris,store,900,2,SIMULATED
+S03,Berlin,store,750,2,SIMULATED
+S04,Madrid,store,650,2,SIMULATED
+S05,Amsterdam,store,600,2,SIMULATED
+ONL,Online,online,2600,1,SIMULATED

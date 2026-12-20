@@ -1,0 +1,6 @@
+# Default configuration (every value shown is the dataclass default in src/config.py; edit to explore assumptions).
+data: {total_units: 10000, n_weeks: 12, demand_supply_ratio: 0.92}
+econ: {holding_rate_weekly: 0.006, goodwill_rate: 0.15, salvage_rate_of_cost: 0.45, markdown_start_week: 10, markdown_pct: 0.20}
+opt:  {dc_reserve_frac: 0.40, force_full_push: true, late_underage_share: 0.15, milp_time_limit_s: 45, milp_rel_gap: 1.0e-6}
+rep:  {supplier_lead_weeks: 3, ship_lead_store: 2, ship_lead_online: 1, budget_frac: 0.12}
+sim:  {n_workers: 4}
