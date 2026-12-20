@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fashion-inventory-allocation"
+version = "1.0.0"
+description = "Fashion inventory allocation, size-curve optimisation and replenishment simulation (synthetic data)"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+dependencies = [
+  "numpy>=2.0",
+  "pandas>=2.2",
+  "scipy>=1.13",
+  "scikit-learn>=1.5",
+  "ortools>=9.10",
+  "duckdb>=1.0",
+  "plotly>=5.22",
+  "streamlit>=1.36",
+  "pyyaml>=6.0",
+  "pyarrow>=16",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.5", "kaleido>=1.0"]
+
+[tool.setuptools.packages.find]
+include = ["src*"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+addopts = "-q"
+markers = ["slow: slower integration tests"]
+
+[tool.ruff]
+line-length = 130
+target-version = "py311"
+[tool.ruff.lint]
+select = ["E", "F", "I", "B"]
+ignore = ["E741", "B905", "E501", "B007", "B023"]
